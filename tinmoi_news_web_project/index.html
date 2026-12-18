@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tin tức mới nhất về thời sự, công nghệ, kinh doanh, thể thao và đời sống.">
+  <title>TinMới — Tin tức mỗi ngày</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar"><span>Thứ Năm, 18 tháng 12, 2026</span><span>Tin nhanh • Góc nhìn • Cập nhật mỗi ngày</span></div>
+    <div class="header-main container">
+      <a class="brand" href="#"><span class="brand-mark">T</span> Tin<span>Mới</span></a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a class="active" href="#" data-category="Tất cả">Trang chủ</a>
+        <a href="#" data-category="Thời sự">Thời sự</a>
+        <a href="#" data-category="Công nghệ">Công nghệ</a>
+        <a href="#" data-category="Kinh doanh">Kinh doanh</a>
+        <a href="#" data-category="Thể thao">Thể thao</a>
+        <a href="#" data-category="Đời sống">Đời sống</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Đổi giao diện">☾</button>
+        <button id="menuToggle" class="icon-btn mobile-menu" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+    <div class="breaking container"><span class="breaking-label">TIN NÓNG</span><span>Những câu chuyện đáng chú ý đang được cập nhật liên tục hôm nay</span><span class="breaking-arrow">↗</span></div>
+  </header>
+
+  <main class="container">
+    <section class="hero-grid">
+      <article class="hero-card article-open" data-id="1">
+        <div class="hero-image image-tech"><span class="image-label">CÔNG NGHỆ</span><div class="visual-chip">AI<br><b>2026</b></div></div>
+        <div class="hero-content"><span class="eyebrow">TIÊU ĐIỂM • 5 phút đọc</span><h1>Trí tuệ nhân tạo đang thay đổi cách chúng ta làm việc và sáng tạo</h1><p>Những xu hướng công nghệ nổi bật và tác động của chúng đến cuộc sống trong năm mới.</p><div class="byline">TinMới Editorial <span>·</span> 08:45</div></div>
+      </article>
+      <div class="hero-side">
+        <article class="side-story article-open" data-id="2"><div class="side-image image-city"></div><div><span class="eyebrow">THỜI SỰ</span><h2>Đô thị xanh: giải pháp cho thành phố hiện đại</h2><div class="byline">4 phút đọc · 09:20</div></div></article>
+        <article class="side-story article-open" data-id="3"><div class="side-image image-business"></div><div><span class="eyebrow">KINH DOANH</span><h2>Thị trường số mở ra cơ hội mới cho doanh nghiệp</h2><div class="byline">6 phút đọc · 10:05</div></div></article>
+        <article class="side-story article-open" data-id="4"><div class="side-image image-sport"></div><div><span class="eyebrow">THỂ THAO</span><h2>Thế hệ vận động viên trẻ và hành trình chinh phục</h2><div class="byline">3 phút đọc · 11:10</div></div></article>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="section-heading"><div><span class="eyebrow">ĐỌC MỚI MỖI NGÀY</span><h2>Tin tức mới nhất</h2></div><div class="search-wrap"><input id="searchInput" type="search" placeholder="Tìm kiếm tin tức…" aria-label="Tìm kiếm tin tức"><span>⌕</span></div></div>
+      <div class="category-pills" id="categoryPills">
+        <button class="pill active" data-category="Tất cả">Tất cả</button><button class="pill" data-category="Thời sự">Thời sự</button><button class="pill" data-category="Công nghệ">Công nghệ</button><button class="pill" data-category="Kinh doanh">Kinh doanh</button><button class="pill" data-category="Thể thao">Thể thao</button><button class="pill" data-category="Đời sống">Đời sống</button>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <p id="emptyState" class="empty-state hidden">Không tìm thấy bài viết phù hợp.</p>
+      <button id="loadMore" class="load-more">Xem thêm bài viết <span>↓</span></button>
+    </section>
+    <section class="newsletter"><div><span class="eyebrow">BẢN TIN TINMỚI</span><h2>Điểm tin đáng chú ý, gửi đến bạn mỗi sáng.</h2><p>Đăng ký nhận bản tin để không bỏ lỡ những chủ đề quan trọng.</p></div><form id="newsletterForm"><input type="email" placeholder="Email của bạn" required><button type="submit">Đăng ký <span>→</span></button></form></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#"><span class="brand-mark">T</span> Tin<span>Mới</span></a><p>© 2026 TinMới. Dự án giao diện tin tức mẫu.</p><div><a href="#">Giới thiệu</a><a href="#">Liên hệ</a><a href="#">Chính sách</a></div></div></footer>
+
+  <dialog id="articleDialog"><button class="dialog-close" id="dialogClose" aria-label="Đóng">×</button><div id="articleDetail"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
